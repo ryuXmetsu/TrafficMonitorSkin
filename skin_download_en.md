@@ -1,147 +1,285 @@
-> Submit a skin by opening an issue in the TrafficMonitorSkin repository with the skin name and download link.
+# TrafficMonitor Skin Collection
 
-**Related links**
+Redesigned English skins for the floating main window. Each package includes expanded and compact layouts. Preview values are illustrative.
 
-Skin editor: [Download](https://github.com/ryuXmetsu/TrafficMonitorSkinEditor/releases)
+## Install
 
-Skin guide: [Customizable skins](https://github.com/ryuXmetsu/TrafficMonitor/blob/master/README.md#customizable-skins)
+Download and extract a ZIP. Copy the desired skin folder, containing `skin.xml` and both background PNGs, into the `skins` folder beside `TrafficMonitor.exe`. For multi-style packages, choose one of the included folders. Restart TrafficMonitor and select the skin in its skin settings.
 
-**Installation**
+The labels are part of the background artwork. Time and weather readings in Prism require the matching TrafficMonitor plugins.
 
-Extract the downloaded ZIP and place the skin folder directly in the `skins` directory next to TrafficMonitor. Avoid nested folders. Restart TrafficMonitor after adding a skin.
+[Skin editor](https://github.com/ryuXmetsu/TrafficMonitorSkinEditor) · [TrafficMonitor](https://github.com/ryuXmetsu/TrafficMonitor)
 
-----------
+## Skins
 
-### Default Skin (Compact)
+### Orbit Slate
 
-![](./skins/默认皮肤%EF%BC%88简洁%EF%BC%89.png)
+Rounded slate panels with cyan accents. The compact view keeps upload and download together.
 
-[Download](./skins/%E9%BB%98%E8%AE%A4%E7%9A%AE%E8%82%A4%EF%BC%88%E7%AE%80%E6%B4%81%EF%BC%89.zip?raw=true)
+Original collection name: 360 Floating Window
 
-**Skin 09 (Compact)**
+Original skin credit: zy
 
-![](./skins/皮肤09%EF%BC%88简洁%EF%BC%89.png)
+**Orbit Slate**
 
-[Download](./skins/%E7%9A%AE%E8%82%A409%EF%BC%88%E7%AE%80%E6%B4%81%EF%BC%89.zip?raw=true)
+![Orbit Slate expanded and compact previews](./skins/orbit-slate-english.png)
 
-### Skin 10 (Vertical)
+[Download Orbit Slate](./skins/orbit-slate-english.zip?raw=true)
 
-![](./skins/皮肤10%EF%BC%88竖排%EF%BC%89.png)
+### Orbit Midnight
 
-[Download](./skins/%E7%9A%AE%E8%82%A410%EF%BC%88%E7%AB%96%E6%8E%92%EF%BC%89.zip?raw=true)
+A deep indigo floating panel with violet highlights and a compact network view.
 
-### Spring
+Original collection name: 360 Floating Window Dark
 
-![](./skins/春意.png)
+Original skin credit: zy
 
-[Download](./skins/%E6%98%A5%E6%84%8F.zip?raw=true)
+**Orbit Midnight**
 
-### Skin 11
+![Orbit Midnight expanded and compact previews](./skins/orbit-midnight-english.png)
 
-![](./skins/皮肤11.png)
-
-[Download](./skins/%E7%9A%AE%E8%82%A411.zip?raw=true)
-
-### Skin 11 (2)
-
-![](./skins/皮肤11%20(2).png)
-
-[Download](./skins/%E7%9A%AE%E8%82%A411%20(2).zip?raw=true)
-
-### 360 Floating Window
-
-![](./skins/360悬浮窗.png)
-
-[Download](./skins/360%E6%82%AC%E6%B5%AE%E7%AA%97.zip?raw=true)
-
-### 360 Floating Window Dark
-
-![](skins/360悬浮窗dark.png)
-
-[Download](./skins/360悬浮窗dark.zip?raw=true)
-
-### Kingsoft Floating Window
-
-![](./skins/金山悬浮窗.png)
-
-[Download](./skins/%E9%87%91%E5%B1%B1%E6%82%AC%E6%B5%AE%E7%AA%97.zip?raw=true)
-
-### Kingsoft Floating Window (2)
-
-![](./skins/金山悬浮窗%20(2).png)
-
-[Download](./skins/%E9%87%91%E5%B1%B1%E6%82%AC%E6%B5%AE%E7%AA%97%20(2).zip?raw=true)
-
-### LT01
-
-![](./skins/LT01.PNG)
-
-Skin author: [LT](https://github.com/zuilintan)
-
-[Download](./skins/LT01.zip?raw=true)
+[Download Orbit Midnight](./skins/orbit-midnight-english.zip?raw=true)
 
 ### Block
 
-![](./skins/Block.png)
+Square modular tiles in black, dark and light finishes. Expanded mode adds CPU and memory.
 
-Skin author: PatZer0
+Original collection name: Block
 
-[Download](./skins/Block.zip?raw=true)
+Original skin credit: PatZer0
 
-### EsnPc
+**Block Black**
 
-EsnPc_Dark
+![Block Black expanded and compact previews](./skins/block-black-english.png)
 
-<img src="./skins/TrafficMonitor-skin-esnpc-dack-demo.png" style="zoom:80%;" />
+**Block Night**
 
-EsnPc_Light
+![Block Night expanded and compact previews](./skins/block-night-english.png)
 
-<img src="./skins/TrafficMonitor-skin-esnpc-light-demo.png" style="zoom:80%;" />
+**Block Day**
 
-Skin author: YeYo（EsnPc.CoM）
+![Block Day expanded and compact previews](./skins/block-day-english.png)
 
-[Download](./skins/EsnPc.zip?raw=true)
+[Download Block](./skins/block-english.zip?raw=true)
 
-### YuLu
+### Circuit
 
-YuLu_Dark
+Circuit-inspired dividers frame network, processor, memory, graphics, disk and temperature readings.
 
-<img src="./skins/YuLu_Dark.png" style="zoom:80%;" />
+Original collection name: EsnPc
 
-YuLu_Light
+Original skin credit: YeYo (EsnPc.CoM)
 
-<img src="./skins/YuLu_Light.png" style="zoom:80%;" />
+**Circuit Night**
 
-[Download](./skins/YuLu_Skin.zip?raw=true)
+![Circuit Night expanded and compact previews](./skins/circuit-night-english.png)
 
-### Modern Floating Ball
+**Circuit Day**
 
-<img src="./skins/现代悬浮球.png" style="zoom:80%;" />
+![Circuit Day expanded and compact previews](./skins/circuit-day-english.png)
 
-Skin author: [暗巷潜光](https://github.com/1247343406/A-TrafficMonitor-s-modern-skin)
+[Download Circuit](./skins/circuit-english.zip?raw=true)
 
-[Download](./skins/现代悬浮球.zip?raw=true)
+### Signal
 
-### New Modern Floating Ball
+A narrow green accent rail with vertically stacked network and system readings.
 
-<img src="./skins/新现代悬浮球.png" style="zoom:80%;" />
+Original collection name: LT01
 
-Skin author: [暗巷潜光](https://github.com/1247343406/A-TrafficMonitor-s-modern-skin)
+Original skin credit: [LT](https://github.com/zuilintan)
 
-[Download](./skins/新现代悬浮球v3.0.1.zip?raw=true)
+**Signal**
+
+![Signal expanded and compact previews](./skins/signal-english.png)
+
+[Download Signal](./skins/signal-english.zip?raw=true)
+
+### Prism
+
+A two-column dashboard in violet day and night finishes. Time and weather slots use the original plugin mappings.
+
+Original collection name: YuLu
+
+Original skin credit: yxw
+
+**Prism Night**
+
+![Prism Night expanded and compact previews](./skins/prism-night-english.png)
+
+**Prism Day**
+
+![Prism Day expanded and compact previews](./skins/prism-day-english.png)
+
+[Download Prism](./skins/prism-english.zip?raw=true)
+
+### Halo
+
+A rounded blue floating panel with a restrained compact network layout.
+
+Original collection name: New Modern Floating Ball
+
+Original skin credit: Starry
+
+**Halo Night**
+
+![Halo Night expanded and compact previews](./skins/halo-night-english.png)
+
+**Halo Day**
+
+![Halo Day expanded and compact previews](./skins/halo-day-english.png)
+
+[Download Halo](./skins/halo-english.zip?raw=true)
+
+### Spring
+
+Soft botanical greens, light panels and understated rules give the monitor an airy look.
+
+Original collection name: Spring
+
+Original skin credit: zy
+
+**Spring**
+
+![Spring expanded and compact previews](./skins/spring-english.png)
+
+[Download Spring](./skins/spring-english.zip?raw=true)
 
 ### Firefly
 
-<img src="./skins/流萤.png" style="zoom:80%;" />
+Warm amber accents and fine circuit lines on a dark background.
 
-Skin author: CommandPrompt-Wang
+Original collection name: Firefly
 
-[Download](./skins/流萤.zip?raw=true)
+Original skin credit: CommandPrompt-Wang
 
-### Huorong Floating Window
+**Firefly**
 
-![](./skins/火绒悬浮窗.png)
+![Firefly expanded and compact previews](./skins/firefly-english.png)
 
-Skin author: black-06
+[Download Firefly](./skins/firefly-english.zip?raw=true)
 
-[Download](./skins/火绒悬浮窗.zip?raw=true)
+### Ember
+
+A warm coral rail stacks network and system readings in a narrow panel.
+
+Original collection name: Huorong Floating Window
+
+Original skin credit: black-06
+
+**Ember**
+
+![Ember expanded and compact previews](./skins/ember-english.png)
+
+[Download Ember](./skins/ember-english.zip?raw=true)
+
+### Aero
+
+A smooth blue floating panel with rounded metric tiles.
+
+Original collection name: Modern Floating Ball
+
+Original skin credit: [暗巷潜光](https://github.com/1247343406/A-TrafficMonitor-s-modern-skin)
+
+**Aero**
+
+![Aero expanded and compact previews](./skins/aero-english.png)
+
+[Download Aero](./skins/aero-english.zip?raw=true)
+
+### Minimal
+
+A light, quiet layout. Compact mode emphasizes CPU and memory.
+
+Original collection name: Skin 09 (Compact)
+
+Original skin credit: zy
+
+**Minimal**
+
+![Minimal expanded and compact previews](./skins/minimal-english.png)
+
+[Download Minimal](./skins/minimal-english.zip?raw=true)
+
+### Vertical
+
+A vertical stack with a blue marker, suited to the edge of the desktop.
+
+Original collection name: Skin 10 (Vertical)
+
+Original skin credit: zy
+
+**Vertical**
+
+![Vertical expanded and compact previews](./skins/vertical-english.png)
+
+[Download Vertical](./skins/vertical-english.zip?raw=true)
+
+### Vector
+
+A balanced grid with teal markers and a compact network strip.
+
+Original collection name: Skin 11
+
+Original skin credit: zy
+
+**Vector**
+
+![Vector expanded and compact previews](./skins/vector-english.png)
+
+[Download Vector](./skins/vector-english.zip?raw=true)
+
+### Vector Contrast
+
+A violet alternative with fine dividing lines and a compact CPU and memory view.
+
+Original collection name: Skin 11 (2)
+
+Original skin credit: zy
+
+**Vector Alt**
+
+![Vector Alt expanded and compact previews](./skins/vector-alt-english.png)
+
+[Download Vector Contrast](./skins/vector-alt-english.zip?raw=true)
+
+### Summit
+
+A teal-accented rail for stacked network and system metrics.
+
+Original collection name: Kingsoft Floating Window
+
+Original skin credit: zy
+
+**Summit**
+
+![Summit expanded and compact previews](./skins/summit-english.png)
+
+[Download Summit](./skins/summit-english.zip?raw=true)
+
+### Summit Contrast
+
+Warm paper tones and subtle rules, with CPU and memory emphasized in compact mode.
+
+Original collection name: Kingsoft Floating Window (2)
+
+Original skin credit: zy
+
+**Summit Contrast**
+
+![Summit Contrast expanded and compact previews](./skins/summit-contrast-english.png)
+
+[Download Summit Contrast](./skins/summit-contrast-english.zip?raw=true)
+
+### Essential
+
+A restrained light default with clear network and system tiles.
+
+Original collection name: Default Skin (Compact)
+
+Original skin credit: zy
+
+**Essential**
+
+![Essential expanded and compact previews](./skins/essential-english.png)
+
+[Download Essential](./skins/essential-english.zip?raw=true)
