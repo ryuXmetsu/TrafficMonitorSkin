@@ -1,6 +1,6 @@
 [
   {
-    "variant": "orbit-slate",
+    "variant": "ryuX_01",
     "package": "orbit-slate",
     "colors": [
       "182735",
@@ -15,18 +15,21 @@
       "up",
       "down"
     ],
-    "author": "zy",
+    "author": "ryuX (redesign); original: zy",
     "pluginMap": {},
-    "title": "Orbit Slate",
+    "title": "ryuX_01",
     "large": [
       "up",
       "down",
       "cpu",
       "memory"
-    ]
+    ],
+    "previousVariant": "orbit-slate",
+    "previousTitle": "Orbit Slate",
+    "originalAuthor": "zy"
   },
   {
-    "variant": "orbit-midnight",
+    "variant": "ryuX_02",
     "package": "orbit-midnight",
     "colors": [
       "10131E",
@@ -41,18 +44,21 @@
       "up",
       "down"
     ],
-    "author": "zy",
+    "author": "ryuX (redesign); original: zy",
     "pluginMap": {},
-    "title": "Orbit Midnight",
+    "title": "ryuX_02",
     "large": [
       "up",
       "down",
       "cpu",
       "memory"
-    ]
+    ],
+    "previousVariant": "orbit-midnight",
+    "previousTitle": "Orbit Midnight",
+    "originalAuthor": "zy"
   },
   {
-    "variant": "block-black",
+    "variant": "ryuX_03",
     "package": "block",
     "colors": [
       "101318",
@@ -67,44 +73,21 @@
       "up",
       "down"
     ],
-    "author": "PatZer0",
+    "author": "ryuX (redesign); original: PatZer0",
     "pluginMap": {},
-    "title": "Block Black",
+    "title": "ryuX_03",
     "large": [
       "up",
       "down",
       "cpu",
       "memory"
-    ]
+    ],
+    "previousVariant": "block-black",
+    "previousTitle": "Block Black",
+    "originalAuthor": "PatZer0"
   },
   {
-    "variant": "block-day",
-    "package": "block",
-    "colors": [
-      "E9EDF3",
-      "FFFFFF",
-      "286AB5",
-      "172B40",
-      "4B6277",
-      "CAD4E1"
-    ],
-    "style": "grid",
-    "small": [
-      "up",
-      "down"
-    ],
-    "author": "PatZer0",
-    "pluginMap": {},
-    "title": "Block Day",
-    "large": [
-      "up",
-      "down",
-      "cpu",
-      "memory"
-    ]
-  },
-  {
-    "variant": "block-night",
+    "variant": "ryuX_04",
     "package": "block",
     "colors": [
       "24272D",
@@ -119,52 +102,50 @@
       "up",
       "down"
     ],
-    "author": "PatZer0",
+    "author": "ryuX (redesign); original: PatZer0",
     "pluginMap": {},
-    "title": "Block Night",
+    "title": "ryuX_04",
     "large": [
       "up",
       "down",
       "cpu",
       "memory"
-    ]
+    ],
+    "previousVariant": "block-night",
+    "previousTitle": "Block Night",
+    "originalAuthor": "PatZer0"
   },
   {
-    "variant": "circuit-day",
-    "package": "circuit",
+    "variant": "ryuX_05",
+    "package": "block",
     "colors": [
-      "EAF2FC",
+      "E9EDF3",
       "FFFFFF",
-      "2563AA",
-      "172B48",
-      "49617E",
-      "C4D5E9"
+      "286AB5",
+      "172B40",
+      "4B6277",
+      "CAD4E1"
     ],
-    "style": "circuit",
+    "style": "grid",
     "small": [
       "up",
-      "down",
-      "cpu",
-      "memory"
+      "down"
     ],
-    "author": "YeYo（EsnPc.CoM）",
+    "author": "ryuX (redesign); original: PatZer0",
     "pluginMap": {},
-    "title": "Circuit Day",
+    "title": "ryuX_05",
     "large": [
       "up",
       "down",
       "cpu",
-      "memory",
-      "gpu",
-      "hdd",
-      "cpu_temperature",
-      "gpu_temperature",
-      "hdd_temperature",
-      "main_board_temperature"
-    ]
+      "memory"
+    ],
+    "previousVariant": "block-day",
+    "previousTitle": "Block Day",
+    "originalAuthor": "PatZer0"
   },
   {
-    "variant": "circuit-night",
+    "variant": "ryuX_06",
     "package": "circuit",
     "colors": [
       "111A2B",
@@ -181,9 +162,9 @@
       "cpu",
       "memory"
     ],
-    "author": "YeYo（EsnPc.CoM）",
+    "author": "ryuX (redesign); original: YeYo（EsnPc.CoM）",
     "pluginMap": {},
-    "title": "Circuit Night",
+    "title": "ryuX_06",
     "large": [
       "up",
       "down",
@@ -195,10 +176,50 @@
       "gpu_temperature",
       "hdd_temperature",
       "main_board_temperature"
-    ]
+    ],
+    "previousVariant": "circuit-night",
+    "previousTitle": "Circuit Night",
+    "originalAuthor": "YeYo（EsnPc.CoM）"
   },
   {
-    "variant": "signal",
+    "variant": "ryuX_07",
+    "package": "circuit",
+    "colors": [
+      "EAF2FC",
+      "FFFFFF",
+      "2563AA",
+      "172B48",
+      "49617E",
+      "C4D5E9"
+    ],
+    "style": "circuit",
+    "small": [
+      "up",
+      "down",
+      "cpu",
+      "memory"
+    ],
+    "author": "ryuX (redesign); original: YeYo（EsnPc.CoM）",
+    "pluginMap": {},
+    "title": "ryuX_07",
+    "large": [
+      "up",
+      "down",
+      "cpu",
+      "memory",
+      "gpu",
+      "hdd",
+      "cpu_temperature",
+      "gpu_temperature",
+      "hdd_temperature",
+      "main_board_temperature"
+    ],
+    "previousVariant": "circuit-day",
+    "previousTitle": "Circuit Day",
+    "originalAuthor": "YeYo（EsnPc.CoM）"
+  },
+  {
+    "variant": "ryuX_08",
     "package": "signal",
     "colors": [
       "162C28",
@@ -213,57 +234,21 @@
       "up",
       "down"
     ],
-    "author": "LT",
+    "author": "ryuX (redesign); original: LT",
     "pluginMap": {},
-    "title": "Signal",
+    "title": "ryuX_08",
     "large": [
       "up",
       "down",
       "cpu",
       "memory"
-    ]
+    ],
+    "previousVariant": "signal",
+    "previousTitle": "Signal",
+    "originalAuthor": "LT"
   },
   {
-    "variant": "prism-day",
-    "package": "prism",
-    "colors": [
-      "F3EAF9",
-      "FFFAFF",
-      "8051A8",
-      "39234D",
-      "6B537A",
-      "D9C6E5"
-    ],
-    "style": "grid",
-    "small": [
-      "up",
-      "down",
-      "cpu",
-      "gpu",
-      "cpu_temperature",
-      "gpu_temperature"
-    ],
-    "author": "yxw",
-    "pluginMap": {
-      "time": "ra1YX2g1",
-      "weather": "NdKZEf39"
-    },
-    "title": "Prism Day",
-    "large": [
-      "up",
-      "down",
-      "cpu",
-      "memory",
-      "gpu",
-      "cpu_temperature",
-      "gpu_temperature",
-      "main_board_temperature",
-      "time",
-      "weather"
-    ]
-  },
-  {
-    "variant": "prism-night",
+    "variant": "ryuX_09",
     "package": "prism",
     "colors": [
       "211B30",
@@ -282,12 +267,12 @@
       "cpu_temperature",
       "gpu_temperature"
     ],
-    "author": "yxw",
+    "author": "ryuX (redesign); original: yxw",
     "pluginMap": {
       "time": "ra1YX2g1",
       "weather": "NdKZEf39"
     },
-    "title": "Prism Night",
+    "title": "ryuX_09",
     "large": [
       "up",
       "down",
@@ -299,10 +284,55 @@
       "main_board_temperature",
       "time",
       "weather"
-    ]
+    ],
+    "previousVariant": "prism-night",
+    "previousTitle": "Prism Night",
+    "originalAuthor": "yxw"
   },
   {
-    "variant": "halo-day",
+    "variant": "ryuX_10",
+    "package": "prism",
+    "colors": [
+      "F3EAF9",
+      "FFFAFF",
+      "8051A8",
+      "39234D",
+      "6B537A",
+      "D9C6E5"
+    ],
+    "style": "grid",
+    "small": [
+      "up",
+      "down",
+      "cpu",
+      "gpu",
+      "cpu_temperature",
+      "gpu_temperature"
+    ],
+    "author": "ryuX (redesign); original: yxw",
+    "pluginMap": {
+      "time": "ra1YX2g1",
+      "weather": "NdKZEf39"
+    },
+    "title": "ryuX_10",
+    "large": [
+      "up",
+      "down",
+      "cpu",
+      "memory",
+      "gpu",
+      "cpu_temperature",
+      "gpu_temperature",
+      "main_board_temperature",
+      "time",
+      "weather"
+    ],
+    "previousVariant": "prism-day",
+    "previousTitle": "Prism Day",
+    "originalAuthor": "yxw"
+  },
+  {
+    "variant": "ryuX_11",
     "package": "halo",
     "colors": [
       "102438",
@@ -317,18 +347,21 @@
       "up",
       "down"
     ],
-    "author": "Starry",
+    "author": "ryuX (redesign); original: Starry",
     "pluginMap": {},
-    "title": "Halo Day",
+    "title": "ryuX_11",
     "large": [
       "up",
       "down",
       "cpu",
       "memory"
-    ]
+    ],
+    "previousVariant": "halo-night",
+    "previousTitle": "Halo Night",
+    "originalAuthor": "Starry"
   },
   {
-    "variant": "halo-night",
+    "variant": "ryuX_12",
     "package": "halo",
     "colors": [
       "102438",
@@ -343,18 +376,21 @@
       "up",
       "down"
     ],
-    "author": "Starry",
+    "author": "ryuX (redesign); original: Starry",
     "pluginMap": {},
-    "title": "Halo Night",
+    "title": "ryuX_12",
     "large": [
       "up",
       "down",
       "cpu",
       "memory"
-    ]
+    ],
+    "previousVariant": "halo-day",
+    "previousTitle": "Halo Day",
+    "originalAuthor": "Starry"
   },
   {
-    "variant": "spring",
+    "variant": "ryuX_13",
     "package": "spring",
     "colors": [
       "E8F2E8",
@@ -369,18 +405,21 @@
       "up",
       "down"
     ],
-    "author": "zy",
+    "author": "ryuX (redesign); original: zy",
     "pluginMap": {},
-    "title": "Spring",
+    "title": "ryuX_13",
     "large": [
       "up",
       "down",
       "cpu",
       "memory"
-    ]
+    ],
+    "previousVariant": "spring",
+    "previousTitle": "Spring",
+    "originalAuthor": "zy"
   },
   {
-    "variant": "firefly",
+    "variant": "ryuX_14",
     "package": "firefly",
     "colors": [
       "222016",
@@ -395,18 +434,21 @@
       "up",
       "down"
     ],
-    "author": "CommandPrompt-Wang",
+    "author": "ryuX (redesign); original: CommandPrompt-Wang",
     "pluginMap": {},
-    "title": "Firefly",
+    "title": "ryuX_14",
     "large": [
       "up",
       "down",
       "cpu",
       "memory"
-    ]
+    ],
+    "previousVariant": "firefly",
+    "previousTitle": "Firefly",
+    "originalAuthor": "CommandPrompt-Wang"
   },
   {
-    "variant": "ember",
+    "variant": "ryuX_15",
     "package": "ember",
     "colors": [
       "2B1A20",
@@ -421,18 +463,21 @@
       "up",
       "down"
     ],
-    "author": "black-06",
+    "author": "ryuX (redesign); original: black-06",
     "pluginMap": {},
-    "title": "Ember",
+    "title": "ryuX_15",
     "large": [
       "up",
       "down",
       "cpu",
       "memory"
-    ]
+    ],
+    "previousVariant": "ember",
+    "previousTitle": "Ember",
+    "originalAuthor": "black-06"
   },
   {
-    "variant": "aero",
+    "variant": "ryuX_16",
     "package": "aero",
     "colors": [
       "17273B",
@@ -447,18 +492,21 @@
       "up",
       "down"
     ],
-    "author": "暗巷潜光",
+    "author": "ryuX (redesign); original: 暗巷潜光",
     "pluginMap": {},
-    "title": "Aero",
+    "title": "ryuX_16",
     "large": [
       "up",
       "down",
       "cpu",
       "memory"
-    ]
+    ],
+    "previousVariant": "aero",
+    "previousTitle": "Aero",
+    "originalAuthor": "暗巷潜光"
   },
   {
-    "variant": "minimal",
+    "variant": "ryuX_17",
     "package": "minimal",
     "colors": [
       "F0F2F6",
@@ -473,18 +521,21 @@
       "cpu",
       "memory"
     ],
-    "author": "zy",
+    "author": "ryuX (redesign); original: zy",
     "pluginMap": {},
-    "title": "Minimal",
+    "title": "ryuX_17",
     "large": [
       "up",
       "down",
       "cpu",
       "memory"
-    ]
+    ],
+    "previousVariant": "minimal",
+    "previousTitle": "Minimal",
+    "originalAuthor": "zy"
   },
   {
-    "variant": "vertical",
+    "variant": "ryuX_18",
     "package": "vertical",
     "colors": [
       "182433",
@@ -499,18 +550,21 @@
       "up",
       "down"
     ],
-    "author": "zy",
+    "author": "ryuX (redesign); original: zy",
     "pluginMap": {},
-    "title": "Vertical",
+    "title": "ryuX_18",
     "large": [
       "up",
       "down",
       "cpu",
       "memory"
-    ]
+    ],
+    "previousVariant": "vertical",
+    "previousTitle": "Vertical",
+    "originalAuthor": "zy"
   },
   {
-    "variant": "vector",
+    "variant": "ryuX_19",
     "package": "vector",
     "colors": [
       "17242B",
@@ -525,18 +579,21 @@
       "up",
       "down"
     ],
-    "author": "zy",
+    "author": "ryuX (redesign); original: zy",
     "pluginMap": {},
-    "title": "Vector",
+    "title": "ryuX_19",
     "large": [
       "up",
       "down",
       "cpu",
       "memory"
-    ]
+    ],
+    "previousVariant": "vector",
+    "previousTitle": "Vector",
+    "originalAuthor": "zy"
   },
   {
-    "variant": "vector-alt",
+    "variant": "ryuX_20",
     "package": "vector-alt",
     "colors": [
       "241D32",
@@ -551,18 +608,21 @@
       "cpu",
       "memory"
     ],
-    "author": "zy",
+    "author": "ryuX (redesign); original: zy",
     "pluginMap": {},
-    "title": "Vector Contrast",
+    "title": "ryuX_20",
     "large": [
       "up",
       "down",
       "cpu",
       "memory"
-    ]
+    ],
+    "previousVariant": "vector-alt",
+    "previousTitle": "Vector Contrast",
+    "originalAuthor": "zy"
   },
   {
-    "variant": "summit",
+    "variant": "ryuX_21",
     "package": "summit",
     "colors": [
       "162F38",
@@ -577,18 +637,21 @@
       "up",
       "down"
     ],
-    "author": "zy",
+    "author": "ryuX (redesign); original: zy",
     "pluginMap": {},
-    "title": "Summit",
+    "title": "ryuX_21",
     "large": [
       "up",
       "down",
       "cpu",
       "memory"
-    ]
+    ],
+    "previousVariant": "summit",
+    "previousTitle": "Summit",
+    "originalAuthor": "zy"
   },
   {
-    "variant": "summit-contrast",
+    "variant": "ryuX_22",
     "package": "summit-contrast",
     "colors": [
       "F4F0E8",
@@ -603,18 +666,21 @@
       "cpu",
       "memory"
     ],
-    "author": "zy",
+    "author": "ryuX (redesign); original: zy",
     "pluginMap": {},
-    "title": "Summit Contrast",
+    "title": "ryuX_22",
     "large": [
       "up",
       "down",
       "cpu",
       "memory"
-    ]
+    ],
+    "previousVariant": "summit-contrast",
+    "previousTitle": "Summit Contrast",
+    "originalAuthor": "zy"
   },
   {
-    "variant": "essential",
+    "variant": "ryuX_23",
     "package": "essential",
     "colors": [
       "EAF1F2",
@@ -629,14 +695,17 @@
       "cpu",
       "memory"
     ],
-    "author": "zy",
+    "author": "ryuX (redesign); original: zy",
     "pluginMap": {},
-    "title": "Essential",
+    "title": "ryuX_23",
     "large": [
       "up",
       "down",
       "cpu",
       "memory"
-    ]
+    ],
+    "previousVariant": "essential",
+    "previousTitle": "Essential",
+    "originalAuthor": "zy"
   }
 ]

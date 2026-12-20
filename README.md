@@ -2,6 +2,8 @@
 
 A collection of redesigned English floating-window skins for [TrafficMonitor](https://github.com/ryuXmetsu/TrafficMonitor).
 
+The redesigned skins are numbered `ryuX_01` through `ryuX_23`.
+
 [Browse previews, descriptions and downloads](skin_download_en.md)
 
 Extract a package and copy the desired skin folder into the skins directory beside TrafficMonitor.exe. Restart TrafficMonitor and select the skin in its settings.

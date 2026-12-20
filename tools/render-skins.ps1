@@ -188,6 +188,7 @@ foreach ($group in $designs | Group-Object package) {
    try { $g.DrawImageUnscaled($a,0,0); $g.DrawImageUnscaled($b,0,$sy) } finally { $a.Dispose(); $b.Dispose() }
    $preview.Save((Join-Path $previews ($design.variant+'.png')),[Drawing.Imaging.ImageFormat]::Png)
   } finally { $g.Dispose(); $preview.Dispose() }
+  [IO.Compression.ZipFile]::CreateFromDirectory($dir,(Join-Path $packages ($design.variant+'.zip')),[IO.Compression.CompressionLevel]::Optimal,$true,[Text.UTF8Encoding]::new($false))
  }
  [IO.Compression.ZipFile]::CreateFromDirectory($packageDir,(Join-Path $packages ($group.Name+'-english.zip')),[IO.Compression.CompressionLevel]::Optimal,$false,[Text.UTF8Encoding]::new($false))
 }

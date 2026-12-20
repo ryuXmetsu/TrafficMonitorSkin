@@ -3,7 +3,8 @@ Add-Type -AssemblyName System.Drawing
 Add-Type -AssemblyName System.IO.Compression.FileSystem
 $root=(Resolve-Path (Join-Path $PSScriptRoot '..')).Path
 $assets=Join-Path $root 'skins'
-$packages=@(Get-ChildItem $assets -Filter '*-english.zip')
+$packages=@(Get-ChildItem $assets -Filter 'ryuX_*.zip')
+if ($packages.Count -ne 23) { throw 'Expected 23 numbered skin packages.' }
 $variants=0
 foreach ($package in $packages) {
  $zip=[IO.Compression.ZipFile]::OpenRead($package.FullName)
@@ -11,6 +12,9 @@ foreach ($package in $packages) {
   $configs=@($zip.Entries | Where-Object Name -eq 'skin.xml')
   if (-not $configs.Count) { throw "No configurations: $($package.Name)" }
   foreach ($config in $configs) {
+   if ($config.FullName -ne ($package.BaseName + '/skin.xml')) {
+    throw "Skin folder does not match package name: $($package.Name)"
+   }
    $reader=[IO.StreamReader]::new($config.Open())
    try { [xml]$xml=$reader.ReadToEnd() } finally { $reader.Dispose() }
    if (-not $xml.root.skin.skin_author) { throw "Missing credit: $($config.FullName)" }
