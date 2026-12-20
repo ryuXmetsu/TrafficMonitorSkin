@@ -1,285 +1,287 @@
 # TrafficMonitor Skin Collection
 
-Redesigned English skins for the floating main window. Each package includes expanded and compact layouts. Preview values are illustrative.
+The numbered ryuX skins are redesigned English skins. Each includes compact and expanded layouts. Preview values are illustrative.
 
 ## Install
 
-Download and extract a ZIP. Copy the desired skin folder, containing `skin.xml` and both background PNGs, into the `skins` folder beside `TrafficMonitor.exe`. For multi-style packages, choose one of the included folders. Restart TrafficMonitor and select the skin in its skin settings.
-
-The labels are part of the background artwork. Time and weather readings in Prism require the matching TrafficMonitor plugins.
+Extract a ZIP and copy its skin folder into the `skins` directory beside `TrafficMonitor.exe`. Restart TrafficMonitor and select the skin in its settings. Time and weather slots in ryuX_09 and ryuX_10 require the matching plugins.
 
 [Skin editor](https://github.com/ryuXmetsu/TrafficMonitorSkinEditor) · [TrafficMonitor](https://github.com/ryuXmetsu/TrafficMonitor)
 
 ## Skins
 
-### Orbit Slate
+### ryuX_01
+
+Formerly Orbit Slate. Original collection name: 360 Floating Window
 
 Rounded slate panels with cyan accents. The compact view keeps upload and download together.
 
-Original collection name: 360 Floating Window
+Redesign: ryuX. Original skin credit: zy.
 
-Original skin credit: zy
+![ryuX_01 expanded and compact previews](./skins/ryuX_01.png)
 
-**Orbit Slate**
+[Download ryuX_01](./skins/ryuX_01.zip?raw=true)
 
-![Orbit Slate expanded and compact previews](./skins/orbit-slate-english.png)
+### ryuX_02
 
-[Download Orbit Slate](./skins/orbit-slate-english.zip?raw=true)
-
-### Orbit Midnight
+Formerly Orbit Midnight. Original collection name: 360 Floating Window Dark
 
 A deep indigo floating panel with violet highlights and a compact network view.
 
-Original collection name: 360 Floating Window Dark
+Redesign: ryuX. Original skin credit: zy.
 
-Original skin credit: zy
+![ryuX_02 expanded and compact previews](./skins/ryuX_02.png)
 
-**Orbit Midnight**
+[Download ryuX_02](./skins/ryuX_02.zip?raw=true)
 
-![Orbit Midnight expanded and compact previews](./skins/orbit-midnight-english.png)
+### ryuX_03
 
-[Download Orbit Midnight](./skins/orbit-midnight-english.zip?raw=true)
-
-### Block
+Formerly Block Black. Original collection name: Block
 
 Square modular tiles in black, dark and light finishes. Expanded mode adds CPU and memory.
 
-Original collection name: Block
+Redesign: ryuX. Original skin credit: PatZer0.
 
-Original skin credit: PatZer0
+![ryuX_03 expanded and compact previews](./skins/ryuX_03.png)
 
-**Block Black**
+[Download ryuX_03](./skins/ryuX_03.zip?raw=true)
 
-![Block Black expanded and compact previews](./skins/block-black-english.png)
+### ryuX_04
 
-**Block Night**
+Formerly Block Night. Original collection name: Block
 
-![Block Night expanded and compact previews](./skins/block-night-english.png)
+Square modular tiles in black, dark and light finishes. Expanded mode adds CPU and memory.
 
-**Block Day**
+Redesign: ryuX. Original skin credit: PatZer0.
 
-![Block Day expanded and compact previews](./skins/block-day-english.png)
+![ryuX_04 expanded and compact previews](./skins/ryuX_04.png)
 
-[Download Block](./skins/block-english.zip?raw=true)
+[Download ryuX_04](./skins/ryuX_04.zip?raw=true)
 
-### Circuit
+### ryuX_05
+
+Formerly Block Day. Original collection name: Block
+
+Square modular tiles in black, dark and light finishes. Expanded mode adds CPU and memory.
+
+Redesign: ryuX. Original skin credit: PatZer0.
+
+![ryuX_05 expanded and compact previews](./skins/ryuX_05.png)
+
+[Download ryuX_05](./skins/ryuX_05.zip?raw=true)
+
+### ryuX_06
+
+Formerly Circuit Night. Original collection name: EsnPc
 
 Circuit-inspired dividers frame network, processor, memory, graphics, disk and temperature readings.
 
-Original collection name: EsnPc
+Redesign: ryuX. Original skin credit: YeYo（EsnPc.CoM）.
 
-Original skin credit: YeYo (EsnPc.CoM)
+![ryuX_06 expanded and compact previews](./skins/ryuX_06.png)
 
-**Circuit Night**
+[Download ryuX_06](./skins/ryuX_06.zip?raw=true)
 
-![Circuit Night expanded and compact previews](./skins/circuit-night-english.png)
+### ryuX_07
 
-**Circuit Day**
+Formerly Circuit Day. Original collection name: EsnPc
 
-![Circuit Day expanded and compact previews](./skins/circuit-day-english.png)
+Circuit-inspired dividers frame network, processor, memory, graphics, disk and temperature readings.
 
-[Download Circuit](./skins/circuit-english.zip?raw=true)
+Redesign: ryuX. Original skin credit: YeYo（EsnPc.CoM）.
 
-### Signal
+![ryuX_07 expanded and compact previews](./skins/ryuX_07.png)
+
+[Download ryuX_07](./skins/ryuX_07.zip?raw=true)
+
+### ryuX_08
+
+Formerly Signal. Original collection name: LT01
 
 A narrow green accent rail with vertically stacked network and system readings.
 
-Original collection name: LT01
+Redesign: ryuX. Original skin credit: LT.
 
-Original skin credit: [LT](https://github.com/zuilintan)
+![ryuX_08 expanded and compact previews](./skins/ryuX_08.png)
 
-**Signal**
+[Download ryuX_08](./skins/ryuX_08.zip?raw=true)
 
-![Signal expanded and compact previews](./skins/signal-english.png)
+### ryuX_09
 
-[Download Signal](./skins/signal-english.zip?raw=true)
-
-### Prism
+Formerly Prism Night. Original collection name: YuLu
 
 A two-column dashboard in violet day and night finishes. Time and weather slots use the original plugin mappings.
 
-Original collection name: YuLu
+Redesign: ryuX. Original skin credit: yxw.
 
-Original skin credit: yxw
+![ryuX_09 expanded and compact previews](./skins/ryuX_09.png)
 
-**Prism Night**
+[Download ryuX_09](./skins/ryuX_09.zip?raw=true)
 
-![Prism Night expanded and compact previews](./skins/prism-night-english.png)
+### ryuX_10
 
-**Prism Day**
+Formerly Prism Day. Original collection name: YuLu
 
-![Prism Day expanded and compact previews](./skins/prism-day-english.png)
+A two-column dashboard in violet day and night finishes. Time and weather slots use the original plugin mappings.
 
-[Download Prism](./skins/prism-english.zip?raw=true)
+Redesign: ryuX. Original skin credit: yxw.
 
-### Halo
+![ryuX_10 expanded and compact previews](./skins/ryuX_10.png)
+
+[Download ryuX_10](./skins/ryuX_10.zip?raw=true)
+
+### ryuX_11
+
+Formerly Halo Night. Original collection name: New Modern Floating Ball
 
 A rounded blue floating panel with a restrained compact network layout.
 
-Original collection name: New Modern Floating Ball
+Redesign: ryuX. Original skin credit: Starry.
 
-Original skin credit: Starry
+![ryuX_11 expanded and compact previews](./skins/ryuX_11.png)
 
-**Halo Night**
+[Download ryuX_11](./skins/ryuX_11.zip?raw=true)
 
-![Halo Night expanded and compact previews](./skins/halo-night-english.png)
+### ryuX_12
 
-**Halo Day**
+Formerly Halo Day. Original collection name: New Modern Floating Ball
 
-![Halo Day expanded and compact previews](./skins/halo-day-english.png)
+A rounded blue floating panel with a restrained compact network layout.
 
-[Download Halo](./skins/halo-english.zip?raw=true)
+Redesign: ryuX. Original skin credit: Starry.
 
-### Spring
+![ryuX_12 expanded and compact previews](./skins/ryuX_12.png)
+
+[Download ryuX_12](./skins/ryuX_12.zip?raw=true)
+
+### ryuX_13
+
+Formerly Spring. Original collection name: Spring
 
 Soft botanical greens, light panels and understated rules give the monitor an airy look.
 
-Original collection name: Spring
+Redesign: ryuX. Original skin credit: zy.
 
-Original skin credit: zy
+![ryuX_13 expanded and compact previews](./skins/ryuX_13.png)
 
-**Spring**
+[Download ryuX_13](./skins/ryuX_13.zip?raw=true)
 
-![Spring expanded and compact previews](./skins/spring-english.png)
+### ryuX_14
 
-[Download Spring](./skins/spring-english.zip?raw=true)
-
-### Firefly
+Formerly Firefly. Original collection name: Firefly
 
 Warm amber accents and fine circuit lines on a dark background.
 
-Original collection name: Firefly
+Redesign: ryuX. Original skin credit: CommandPrompt-Wang.
 
-Original skin credit: CommandPrompt-Wang
+![ryuX_14 expanded and compact previews](./skins/ryuX_14.png)
 
-**Firefly**
+[Download ryuX_14](./skins/ryuX_14.zip?raw=true)
 
-![Firefly expanded and compact previews](./skins/firefly-english.png)
+### ryuX_15
 
-[Download Firefly](./skins/firefly-english.zip?raw=true)
-
-### Ember
+Formerly Ember. Original collection name: Huorong Floating Window
 
 A warm coral rail stacks network and system readings in a narrow panel.
 
-Original collection name: Huorong Floating Window
+Redesign: ryuX. Original skin credit: black-06.
 
-Original skin credit: black-06
+![ryuX_15 expanded and compact previews](./skins/ryuX_15.png)
 
-**Ember**
+[Download ryuX_15](./skins/ryuX_15.zip?raw=true)
 
-![Ember expanded and compact previews](./skins/ember-english.png)
+### ryuX_16
 
-[Download Ember](./skins/ember-english.zip?raw=true)
-
-### Aero
+Formerly Aero. Original collection name: Modern Floating Ball
 
 A smooth blue floating panel with rounded metric tiles.
 
-Original collection name: Modern Floating Ball
+Redesign: ryuX. Original skin credit: 暗巷潜光.
 
-Original skin credit: [暗巷潜光](https://github.com/1247343406/A-TrafficMonitor-s-modern-skin)
+![ryuX_16 expanded and compact previews](./skins/ryuX_16.png)
 
-**Aero**
+[Download ryuX_16](./skins/ryuX_16.zip?raw=true)
 
-![Aero expanded and compact previews](./skins/aero-english.png)
+### ryuX_17
 
-[Download Aero](./skins/aero-english.zip?raw=true)
-
-### Minimal
+Formerly Minimal. Original collection name: Skin 09 (Compact)
 
 A light, quiet layout. Compact mode emphasizes CPU and memory.
 
-Original collection name: Skin 09 (Compact)
+Redesign: ryuX. Original skin credit: zy.
 
-Original skin credit: zy
+![ryuX_17 expanded and compact previews](./skins/ryuX_17.png)
 
-**Minimal**
+[Download ryuX_17](./skins/ryuX_17.zip?raw=true)
 
-![Minimal expanded and compact previews](./skins/minimal-english.png)
+### ryuX_18
 
-[Download Minimal](./skins/minimal-english.zip?raw=true)
-
-### Vertical
+Formerly Vertical. Original collection name: Skin 10 (Vertical)
 
 A vertical stack with a blue marker, suited to the edge of the desktop.
 
-Original collection name: Skin 10 (Vertical)
+Redesign: ryuX. Original skin credit: zy.
 
-Original skin credit: zy
+![ryuX_18 expanded and compact previews](./skins/ryuX_18.png)
 
-**Vertical**
+[Download ryuX_18](./skins/ryuX_18.zip?raw=true)
 
-![Vertical expanded and compact previews](./skins/vertical-english.png)
+### ryuX_19
 
-[Download Vertical](./skins/vertical-english.zip?raw=true)
-
-### Vector
+Formerly Vector. Original collection name: Skin 11
 
 A balanced grid with teal markers and a compact network strip.
 
-Original collection name: Skin 11
+Redesign: ryuX. Original skin credit: zy.
 
-Original skin credit: zy
+![ryuX_19 expanded and compact previews](./skins/ryuX_19.png)
 
-**Vector**
+[Download ryuX_19](./skins/ryuX_19.zip?raw=true)
 
-![Vector expanded and compact previews](./skins/vector-english.png)
+### ryuX_20
 
-[Download Vector](./skins/vector-english.zip?raw=true)
-
-### Vector Contrast
+Formerly Vector Contrast. Original collection name: Skin 11 (2)
 
 A violet alternative with fine dividing lines and a compact CPU and memory view.
 
-Original collection name: Skin 11 (2)
+Redesign: ryuX. Original skin credit: zy.
 
-Original skin credit: zy
+![ryuX_20 expanded and compact previews](./skins/ryuX_20.png)
 
-**Vector Alt**
+[Download ryuX_20](./skins/ryuX_20.zip?raw=true)
 
-![Vector Alt expanded and compact previews](./skins/vector-alt-english.png)
+### ryuX_21
 
-[Download Vector Contrast](./skins/vector-alt-english.zip?raw=true)
-
-### Summit
+Formerly Summit. Original collection name: Kingsoft Floating Window
 
 A teal-accented rail for stacked network and system metrics.
 
-Original collection name: Kingsoft Floating Window
+Redesign: ryuX. Original skin credit: zy.
 
-Original skin credit: zy
+![ryuX_21 expanded and compact previews](./skins/ryuX_21.png)
 
-**Summit**
+[Download ryuX_21](./skins/ryuX_21.zip?raw=true)
 
-![Summit expanded and compact previews](./skins/summit-english.png)
+### ryuX_22
 
-[Download Summit](./skins/summit-english.zip?raw=true)
-
-### Summit Contrast
+Formerly Summit Contrast. Original collection name: Kingsoft Floating Window (2)
 
 Warm paper tones and subtle rules, with CPU and memory emphasized in compact mode.
 
-Original collection name: Kingsoft Floating Window (2)
+Redesign: ryuX. Original skin credit: zy.
 
-Original skin credit: zy
+![ryuX_22 expanded and compact previews](./skins/ryuX_22.png)
 
-**Summit Contrast**
+[Download ryuX_22](./skins/ryuX_22.zip?raw=true)
 
-![Summit Contrast expanded and compact previews](./skins/summit-contrast-english.png)
+### ryuX_23
 
-[Download Summit Contrast](./skins/summit-contrast-english.zip?raw=true)
-
-### Essential
+Formerly Essential. Original collection name: Default Skin (Compact)
 
 A restrained light default with clear network and system tiles.
 
-Original collection name: Default Skin (Compact)
+Redesign: ryuX. Original skin credit: zy.
 
-Original skin credit: zy
+![ryuX_23 expanded and compact previews](./skins/ryuX_23.png)
 
-**Essential**
-
-![Essential expanded and compact previews](./skins/essential-english.png)
-
-[Download Essential](./skins/essential-english.zip?raw=true)
+[Download ryuX_23](./skins/ryuX_23.zip?raw=true)
