@@ -1,0 +1,642 @@
+[
+  {
+    "variant": "orbit-slate",
+    "package": "orbit-slate",
+    "colors": [
+      "182735",
+      "263C4D",
+      "58D5E8",
+      "F1F7FA",
+      "A8C5D2",
+      "395367"
+    ],
+    "style": "capsule",
+    "small": [
+      "up",
+      "down"
+    ],
+    "author": "zy",
+    "pluginMap": {},
+    "title": "Orbit Slate",
+    "large": [
+      "up",
+      "down",
+      "cpu",
+      "memory"
+    ]
+  },
+  {
+    "variant": "orbit-midnight",
+    "package": "orbit-midnight",
+    "colors": [
+      "10131E",
+      "1D2434",
+      "9D9BFF",
+      "F0F0FF",
+      "AEB2D2",
+      "343C56"
+    ],
+    "style": "capsule",
+    "small": [
+      "up",
+      "down"
+    ],
+    "author": "zy",
+    "pluginMap": {},
+    "title": "Orbit Midnight",
+    "large": [
+      "up",
+      "down",
+      "cpu",
+      "memory"
+    ]
+  },
+  {
+    "variant": "block-black",
+    "package": "block",
+    "colors": [
+      "101318",
+      "1D222A",
+      "76E6A2",
+      "F4F7F5",
+      "A6B8B0",
+      "343D44"
+    ],
+    "style": "grid",
+    "small": [
+      "up",
+      "down"
+    ],
+    "author": "PatZer0",
+    "pluginMap": {},
+    "title": "Block Black",
+    "large": [
+      "up",
+      "down",
+      "cpu",
+      "memory"
+    ]
+  },
+  {
+    "variant": "block-day",
+    "package": "block",
+    "colors": [
+      "E9EDF3",
+      "FFFFFF",
+      "286AB5",
+      "172B40",
+      "4B6277",
+      "CAD4E1"
+    ],
+    "style": "grid",
+    "small": [
+      "up",
+      "down"
+    ],
+    "author": "PatZer0",
+    "pluginMap": {},
+    "title": "Block Day",
+    "large": [
+      "up",
+      "down",
+      "cpu",
+      "memory"
+    ]
+  },
+  {
+    "variant": "block-night",
+    "package": "block",
+    "colors": [
+      "24272D",
+      "30353D",
+      "80C5FF",
+      "F0F5FF",
+      "B0BBC9",
+      "454C57"
+    ],
+    "style": "grid",
+    "small": [
+      "up",
+      "down"
+    ],
+    "author": "PatZer0",
+    "pluginMap": {},
+    "title": "Block Night",
+    "large": [
+      "up",
+      "down",
+      "cpu",
+      "memory"
+    ]
+  },
+  {
+    "variant": "circuit-day",
+    "package": "circuit",
+    "colors": [
+      "EAF2FC",
+      "FFFFFF",
+      "2563AA",
+      "172B48",
+      "49617E",
+      "C4D5E9"
+    ],
+    "style": "circuit",
+    "small": [
+      "up",
+      "down",
+      "cpu",
+      "memory"
+    ],
+    "author": "YeYo（EsnPc.CoM）",
+    "pluginMap": {},
+    "title": "Circuit Day",
+    "large": [
+      "up",
+      "down",
+      "cpu",
+      "memory",
+      "gpu",
+      "hdd",
+      "cpu_temperature",
+      "gpu_temperature",
+      "hdd_temperature",
+      "main_board_temperature"
+    ]
+  },
+  {
+    "variant": "circuit-night",
+    "package": "circuit",
+    "colors": [
+      "111A2B",
+      "1B2940",
+      "71BAFF",
+      "F0F6FF",
+      "A9BEDC",
+      "354966"
+    ],
+    "style": "circuit",
+    "small": [
+      "up",
+      "down",
+      "cpu",
+      "memory"
+    ],
+    "author": "YeYo（EsnPc.CoM）",
+    "pluginMap": {},
+    "title": "Circuit Night",
+    "large": [
+      "up",
+      "down",
+      "cpu",
+      "memory",
+      "gpu",
+      "hdd",
+      "cpu_temperature",
+      "gpu_temperature",
+      "hdd_temperature",
+      "main_board_temperature"
+    ]
+  },
+  {
+    "variant": "signal",
+    "package": "signal",
+    "colors": [
+      "162C28",
+      "244139",
+      "71E5AC",
+      "EDFFF4",
+      "AACABD",
+      "3B5B50"
+    ],
+    "style": "rail",
+    "small": [
+      "up",
+      "down"
+    ],
+    "author": "LT",
+    "pluginMap": {},
+    "title": "Signal",
+    "large": [
+      "up",
+      "down",
+      "cpu",
+      "memory"
+    ]
+  },
+  {
+    "variant": "prism-day",
+    "package": "prism",
+    "colors": [
+      "F3EAF9",
+      "FFFAFF",
+      "8051A8",
+      "39234D",
+      "6B537A",
+      "D9C6E5"
+    ],
+    "style": "grid",
+    "small": [
+      "up",
+      "down",
+      "cpu",
+      "gpu",
+      "cpu_temperature",
+      "gpu_temperature"
+    ],
+    "author": "yxw",
+    "pluginMap": {
+      "time": "ra1YX2g1",
+      "weather": "NdKZEf39"
+    },
+    "title": "Prism Day",
+    "large": [
+      "up",
+      "down",
+      "cpu",
+      "memory",
+      "gpu",
+      "cpu_temperature",
+      "gpu_temperature",
+      "main_board_temperature",
+      "time",
+      "weather"
+    ]
+  },
+  {
+    "variant": "prism-night",
+    "package": "prism",
+    "colors": [
+      "211B30",
+      "302642",
+      "D7A0FF",
+      "FBF2FF",
+      "C2ADCE",
+      "4D3B5D"
+    ],
+    "style": "grid",
+    "small": [
+      "up",
+      "down",
+      "cpu",
+      "gpu",
+      "cpu_temperature",
+      "gpu_temperature"
+    ],
+    "author": "yxw",
+    "pluginMap": {
+      "time": "ra1YX2g1",
+      "weather": "NdKZEf39"
+    },
+    "title": "Prism Night",
+    "large": [
+      "up",
+      "down",
+      "cpu",
+      "memory",
+      "gpu",
+      "cpu_temperature",
+      "gpu_temperature",
+      "main_board_temperature",
+      "time",
+      "weather"
+    ]
+  },
+  {
+    "variant": "halo-day",
+    "package": "halo",
+    "colors": [
+      "102438",
+      "1B3952",
+      "50C7FF",
+      "F1FAFF",
+      "A9C8DD",
+      "31536D"
+    ],
+    "style": "capsule",
+    "small": [
+      "up",
+      "down"
+    ],
+    "author": "Starry",
+    "pluginMap": {},
+    "title": "Halo Day",
+    "large": [
+      "up",
+      "down",
+      "cpu",
+      "memory"
+    ]
+  },
+  {
+    "variant": "halo-night",
+    "package": "halo",
+    "colors": [
+      "102438",
+      "1B3952",
+      "50C7FF",
+      "F1FAFF",
+      "A9C8DD",
+      "31536D"
+    ],
+    "style": "capsule",
+    "small": [
+      "up",
+      "down"
+    ],
+    "author": "Starry",
+    "pluginMap": {},
+    "title": "Halo Night",
+    "large": [
+      "up",
+      "down",
+      "cpu",
+      "memory"
+    ]
+  },
+  {
+    "variant": "spring",
+    "package": "spring",
+    "colors": [
+      "E8F2E8",
+      "F7FBF4",
+      "328254",
+      "173B28",
+      "486A53",
+      "B7D1BB"
+    ],
+    "style": "soft",
+    "small": [
+      "up",
+      "down"
+    ],
+    "author": "zy",
+    "pluginMap": {},
+    "title": "Spring",
+    "large": [
+      "up",
+      "down",
+      "cpu",
+      "memory"
+    ]
+  },
+  {
+    "variant": "firefly",
+    "package": "firefly",
+    "colors": [
+      "222016",
+      "34301D",
+      "FFD66D",
+      "FFF9E4",
+      "C9BB91",
+      "514A30"
+    ],
+    "style": "circuit",
+    "small": [
+      "up",
+      "down"
+    ],
+    "author": "CommandPrompt-Wang",
+    "pluginMap": {},
+    "title": "Firefly",
+    "large": [
+      "up",
+      "down",
+      "cpu",
+      "memory"
+    ]
+  },
+  {
+    "variant": "ember",
+    "package": "ember",
+    "colors": [
+      "2B1A20",
+      "412630",
+      "FF9A78",
+      "FFF2EE",
+      "D6B3B3",
+      "63404A"
+    ],
+    "style": "rail",
+    "small": [
+      "up",
+      "down"
+    ],
+    "author": "black-06",
+    "pluginMap": {},
+    "title": "Ember",
+    "large": [
+      "up",
+      "down",
+      "cpu",
+      "memory"
+    ]
+  },
+  {
+    "variant": "aero",
+    "package": "aero",
+    "colors": [
+      "17273B",
+      "233A56",
+      "78C4FF",
+      "F0F8FF",
+      "AEC5DB",
+      "385676"
+    ],
+    "style": "capsule",
+    "small": [
+      "up",
+      "down"
+    ],
+    "author": "暗巷潜光",
+    "pluginMap": {},
+    "title": "Aero",
+    "large": [
+      "up",
+      "down",
+      "cpu",
+      "memory"
+    ]
+  },
+  {
+    "variant": "minimal",
+    "package": "minimal",
+    "colors": [
+      "F0F2F6",
+      "FFFFFF",
+      "4969B5",
+      "1D2941",
+      "53627A",
+      "CDD4E0"
+    ],
+    "style": "soft",
+    "small": [
+      "cpu",
+      "memory"
+    ],
+    "author": "zy",
+    "pluginMap": {},
+    "title": "Minimal",
+    "large": [
+      "up",
+      "down",
+      "cpu",
+      "memory"
+    ]
+  },
+  {
+    "variant": "vertical",
+    "package": "vertical",
+    "colors": [
+      "182433",
+      "243549",
+      "86B9FF",
+      "F2F7FF",
+      "B0C2D8",
+      "3A4E67"
+    ],
+    "style": "stack",
+    "small": [
+      "up",
+      "down"
+    ],
+    "author": "zy",
+    "pluginMap": {},
+    "title": "Vertical",
+    "large": [
+      "up",
+      "down",
+      "cpu",
+      "memory"
+    ]
+  },
+  {
+    "variant": "vector",
+    "package": "vector",
+    "colors": [
+      "17242B",
+      "22343D",
+      "5CE1CA",
+      "EFFAF8",
+      "A8C5C1",
+      "38515A"
+    ],
+    "style": "grid",
+    "small": [
+      "up",
+      "down"
+    ],
+    "author": "zy",
+    "pluginMap": {},
+    "title": "Vector",
+    "large": [
+      "up",
+      "down",
+      "cpu",
+      "memory"
+    ]
+  },
+  {
+    "variant": "vector-alt",
+    "package": "vector-alt",
+    "colors": [
+      "241D32",
+      "352942",
+      "C8A3FF",
+      "FAF3FF",
+      "C5B1D3",
+      "52405F"
+    ],
+    "style": "circuit",
+    "small": [
+      "cpu",
+      "memory"
+    ],
+    "author": "zy",
+    "pluginMap": {},
+    "title": "Vector Contrast",
+    "large": [
+      "up",
+      "down",
+      "cpu",
+      "memory"
+    ]
+  },
+  {
+    "variant": "summit",
+    "package": "summit",
+    "colors": [
+      "162F38",
+      "22444E",
+      "65E1D4",
+      "EEFFFC",
+      "A6CBC8",
+      "345C63"
+    ],
+    "style": "rail",
+    "small": [
+      "up",
+      "down"
+    ],
+    "author": "zy",
+    "pluginMap": {},
+    "title": "Summit",
+    "large": [
+      "up",
+      "down",
+      "cpu",
+      "memory"
+    ]
+  },
+  {
+    "variant": "summit-contrast",
+    "package": "summit-contrast",
+    "colors": [
+      "F4F0E8",
+      "FFFCF6",
+      "A65D2C",
+      "3D2D22",
+      "735B49",
+      "D9C9B8"
+    ],
+    "style": "soft",
+    "small": [
+      "cpu",
+      "memory"
+    ],
+    "author": "zy",
+    "pluginMap": {},
+    "title": "Summit Contrast",
+    "large": [
+      "up",
+      "down",
+      "cpu",
+      "memory"
+    ]
+  },
+  {
+    "variant": "essential",
+    "package": "essential",
+    "colors": [
+      "EAF1F2",
+      "F7FCFC",
+      "287C85",
+      "18373A",
+      "4B696D",
+      "BDD2D4"
+    ],
+    "style": "soft",
+    "small": [
+      "cpu",
+      "memory"
+    ],
+    "author": "zy",
+    "pluginMap": {},
+    "title": "Essential",
+    "large": [
+      "up",
+      "down",
+      "cpu",
+      "memory"
+    ]
+  }
+]
