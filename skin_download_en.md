@@ -1,6 +1,6 @@
 # TrafficMonitor Skin Collection
 
-The numbered ryuX skins are redesigned English skins. Each includes compact and expanded layouts. Preview values are illustrative.
+The numbered ryuX skins are redesigned English skins. Each includes compact and expanded layouts. Preview values are illustrative. Backgrounds are rendered at 3× resolution and labels are drawn by TrafficMonitor.
 
 ## Install
 
@@ -18,7 +18,7 @@ Rounded slate panels with cyan accents. The compact view keeps upload and downlo
 
 Redesign: ryuX. Original skin credit: zy.
 
-![ryuX_01 expanded and compact previews](./skins/ryuX_01.png)
+<img src="./skins/ryuX_01.png" alt="ryuX_01 expanded and compact previews" width="500">
 
 [Download ryuX_01](./skins/ryuX_01.zip?raw=true)
 
@@ -30,7 +30,7 @@ A deep indigo floating panel with violet highlights and a compact network view.
 
 Redesign: ryuX. Original skin credit: zy.
 
-![ryuX_02 expanded and compact previews](./skins/ryuX_02.png)
+<img src="./skins/ryuX_02.png" alt="ryuX_02 expanded and compact previews" width="500">
 
 [Download ryuX_02](./skins/ryuX_02.zip?raw=true)
 
@@ -42,7 +42,7 @@ Square modular tiles in black, dark and light finishes. Expanded mode adds CPU a
 
 Redesign: ryuX. Original skin credit: PatZer0.
 
-![ryuX_03 expanded and compact previews](./skins/ryuX_03.png)
+<img src="./skins/ryuX_03.png" alt="ryuX_03 expanded and compact previews" width="500">
 
 [Download ryuX_03](./skins/ryuX_03.zip?raw=true)
 
@@ -54,7 +54,7 @@ Square modular tiles in black, dark and light finishes. Expanded mode adds CPU a
 
 Redesign: ryuX. Original skin credit: PatZer0.
 
-![ryuX_04 expanded and compact previews](./skins/ryuX_04.png)
+<img src="./skins/ryuX_04.png" alt="ryuX_04 expanded and compact previews" width="500">
 
 [Download ryuX_04](./skins/ryuX_04.zip?raw=true)
 
@@ -66,7 +66,7 @@ Square modular tiles in black, dark and light finishes. Expanded mode adds CPU a
 
 Redesign: ryuX. Original skin credit: PatZer0.
 
-![ryuX_05 expanded and compact previews](./skins/ryuX_05.png)
+<img src="./skins/ryuX_05.png" alt="ryuX_05 expanded and compact previews" width="500">
 
 [Download ryuX_05](./skins/ryuX_05.zip?raw=true)
 
@@ -78,7 +78,7 @@ Circuit-inspired dividers frame network, processor, memory, graphics, disk and t
 
 Redesign: ryuX. Original skin credit: YeYo（EsnPc.CoM）.
 
-![ryuX_06 expanded and compact previews](./skins/ryuX_06.png)
+<img src="./skins/ryuX_06.png" alt="ryuX_06 expanded and compact previews" width="500">
 
 [Download ryuX_06](./skins/ryuX_06.zip?raw=true)
 
@@ -90,7 +90,7 @@ Circuit-inspired dividers frame network, processor, memory, graphics, disk and t
 
 Redesign: ryuX. Original skin credit: YeYo（EsnPc.CoM）.
 
-![ryuX_07 expanded and compact previews](./skins/ryuX_07.png)
+<img src="./skins/ryuX_07.png" alt="ryuX_07 expanded and compact previews" width="500">
 
 [Download ryuX_07](./skins/ryuX_07.zip?raw=true)
 
@@ -102,7 +102,7 @@ A narrow green accent rail with vertically stacked network and system readings.
 
 Redesign: ryuX. Original skin credit: LT.
 
-![ryuX_08 expanded and compact previews](./skins/ryuX_08.png)
+<img src="./skins/ryuX_08.png" alt="ryuX_08 expanded and compact previews" width="500">
 
 [Download ryuX_08](./skins/ryuX_08.zip?raw=true)
 
@@ -114,7 +114,7 @@ A two-column dashboard in violet day and night finishes. Time and weather slots 
 
 Redesign: ryuX. Original skin credit: yxw.
 
-![ryuX_09 expanded and compact previews](./skins/ryuX_09.png)
+<img src="./skins/ryuX_09.png" alt="ryuX_09 expanded and compact previews" width="500">
 
 [Download ryuX_09](./skins/ryuX_09.zip?raw=true)
 
@@ -126,7 +126,7 @@ A two-column dashboard in violet day and night finishes. Time and weather slots 
 
 Redesign: ryuX. Original skin credit: yxw.
 
-![ryuX_10 expanded and compact previews](./skins/ryuX_10.png)
+<img src="./skins/ryuX_10.png" alt="ryuX_10 expanded and compact previews" width="500">
 
 [Download ryuX_10](./skins/ryuX_10.zip?raw=true)
 
@@ -138,7 +138,7 @@ A rounded blue floating panel with a restrained compact network layout.
 
 Redesign: ryuX. Original skin credit: Starry.
 
-![ryuX_11 expanded and compact previews](./skins/ryuX_11.png)
+<img src="./skins/ryuX_11.png" alt="ryuX_11 expanded and compact previews" width="500">
 
 [Download ryuX_11](./skins/ryuX_11.zip?raw=true)
 
@@ -150,7 +150,7 @@ A rounded blue floating panel with a restrained compact network layout.
 
 Redesign: ryuX. Original skin credit: Starry.
 
-![ryuX_12 expanded and compact previews](./skins/ryuX_12.png)
+<img src="./skins/ryuX_12.png" alt="ryuX_12 expanded and compact previews" width="500">
 
 [Download ryuX_12](./skins/ryuX_12.zip?raw=true)
 
@@ -162,7 +162,7 @@ Soft botanical greens, light panels and understated rules give the monitor an ai
 
 Redesign: ryuX. Original skin credit: zy.
 
-![ryuX_13 expanded and compact previews](./skins/ryuX_13.png)
+<img src="./skins/ryuX_13.png" alt="ryuX_13 expanded and compact previews" width="500">
 
 [Download ryuX_13](./skins/ryuX_13.zip?raw=true)
 
@@ -174,7 +174,7 @@ Warm amber accents and fine circuit lines on a dark background.
 
 Redesign: ryuX. Original skin credit: CommandPrompt-Wang.
 
-![ryuX_14 expanded and compact previews](./skins/ryuX_14.png)
+<img src="./skins/ryuX_14.png" alt="ryuX_14 expanded and compact previews" width="500">
 
 [Download ryuX_14](./skins/ryuX_14.zip?raw=true)
 
@@ -186,7 +186,7 @@ A warm coral rail stacks network and system readings in a narrow panel.
 
 Redesign: ryuX. Original skin credit: black-06.
 
-![ryuX_15 expanded and compact previews](./skins/ryuX_15.png)
+<img src="./skins/ryuX_15.png" alt="ryuX_15 expanded and compact previews" width="500">
 
 [Download ryuX_15](./skins/ryuX_15.zip?raw=true)
 
@@ -198,7 +198,7 @@ A smooth blue floating panel with rounded metric tiles.
 
 Redesign: ryuX. Original skin credit: 暗巷潜光.
 
-![ryuX_16 expanded and compact previews](./skins/ryuX_16.png)
+<img src="./skins/ryuX_16.png" alt="ryuX_16 expanded and compact previews" width="500">
 
 [Download ryuX_16](./skins/ryuX_16.zip?raw=true)
 
@@ -210,7 +210,7 @@ A light, quiet layout. Compact mode emphasizes CPU and memory.
 
 Redesign: ryuX. Original skin credit: zy.
 
-![ryuX_17 expanded and compact previews](./skins/ryuX_17.png)
+<img src="./skins/ryuX_17.png" alt="ryuX_17 expanded and compact previews" width="500">
 
 [Download ryuX_17](./skins/ryuX_17.zip?raw=true)
 
@@ -222,7 +222,7 @@ A vertical stack with a blue marker, suited to the edge of the desktop.
 
 Redesign: ryuX. Original skin credit: zy.
 
-![ryuX_18 expanded and compact previews](./skins/ryuX_18.png)
+<img src="./skins/ryuX_18.png" alt="ryuX_18 expanded and compact previews" width="500">
 
 [Download ryuX_18](./skins/ryuX_18.zip?raw=true)
 
@@ -234,7 +234,7 @@ A balanced grid with teal markers and a compact network strip.
 
 Redesign: ryuX. Original skin credit: zy.
 
-![ryuX_19 expanded and compact previews](./skins/ryuX_19.png)
+<img src="./skins/ryuX_19.png" alt="ryuX_19 expanded and compact previews" width="500">
 
 [Download ryuX_19](./skins/ryuX_19.zip?raw=true)
 
@@ -246,7 +246,7 @@ A violet alternative with fine dividing lines and a compact CPU and memory view.
 
 Redesign: ryuX. Original skin credit: zy.
 
-![ryuX_20 expanded and compact previews](./skins/ryuX_20.png)
+<img src="./skins/ryuX_20.png" alt="ryuX_20 expanded and compact previews" width="500">
 
 [Download ryuX_20](./skins/ryuX_20.zip?raw=true)
 
@@ -258,7 +258,7 @@ A teal-accented rail for stacked network and system metrics.
 
 Redesign: ryuX. Original skin credit: zy.
 
-![ryuX_21 expanded and compact previews](./skins/ryuX_21.png)
+<img src="./skins/ryuX_21.png" alt="ryuX_21 expanded and compact previews" width="500">
 
 [Download ryuX_21](./skins/ryuX_21.zip?raw=true)
 
@@ -270,7 +270,7 @@ Warm paper tones and subtle rules, with CPU and memory emphasized in compact mod
 
 Redesign: ryuX. Original skin credit: zy.
 
-![ryuX_22 expanded and compact previews](./skins/ryuX_22.png)
+<img src="./skins/ryuX_22.png" alt="ryuX_22 expanded and compact previews" width="500">
 
 [Download ryuX_22](./skins/ryuX_22.zip?raw=true)
 
@@ -282,6 +282,6 @@ A restrained light default with clear network and system tiles.
 
 Redesign: ryuX. Original skin credit: zy.
 
-![ryuX_23 expanded and compact previews](./skins/ryuX_23.png)
+<img src="./skins/ryuX_23.png" alt="ryuX_23 expanded and compact previews" width="500">
 
 [Download ryuX_23](./skins/ryuX_23.zip?raw=true)

@@ -18,6 +18,9 @@ foreach ($package in $packages) {
    $reader=[IO.StreamReader]::new($config.Open())
    try { [xml]$xml=$reader.ReadToEnd() } finally { $reader.Dispose() }
    if (-not $xml.root.skin.skin_author) { throw "Missing credit: $($config.FullName)" }
+   if ($xml.root.layout.no_label -ne '0' -or [int]$xml.root.skin.font.size -lt 10) {
+    throw "Expected readable, live-rendered labels: $($config.FullName)"
+   }
    $prefix=$config.FullName.Substring(0,$config.FullName.Length-'skin.xml'.Length)
    foreach ($mode in 'l','s') {
     $layout=$xml.root.layout.("layout_"+$mode)
@@ -28,7 +31,7 @@ foreach ($package in $packages) {
     $stream=$imageEntry.Open()
     try {
      $image=[Drawing.Image]::FromStream($stream)
-     try { if ($image.Width -ne $w -or $image.Height -ne $h) { throw "Dimension mismatch: $prefix$imageName" } }
+     try { if ($image.Width -ne ($w*3) -or $image.Height -ne ($h*3)) { throw "Expected 3x background: $prefix$imageName" } }
      finally { $image.Dispose() }
     } finally { $stream.Dispose() }
     foreach ($item in $layout.ChildNodes | Where-Object NodeType -eq 'Element') {
