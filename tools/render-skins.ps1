@@ -78,13 +78,16 @@ function Layout([string[]]$items, [string]$style) {
 }
 function Render($layout, $palette, $style, $title, $file, $samplesOn) {
  $bg,$panel,$accent,$fg,$muted,$border=$palette
- $bmp=[Drawing.Bitmap]::new($layout.w,$layout.h,[Drawing.Imaging.PixelFormat]::Format32bppArgb)
+ # Render at 3x the logical size so the background stays smooth on high-DPI displays.
+ $scale=3
+ $bmp=[Drawing.Bitmap]::new(($layout.w*$scale),($layout.h*$scale),[Drawing.Imaging.PixelFormat]::Format32bppArgb)
  $g=[Drawing.Graphics]::FromImage($bmp)
+ $g.ScaleTransform($scale,$scale)
  $g.SmoothingMode=[Drawing.Drawing2D.SmoothingMode]::AntiAlias
  $g.TextRenderingHint=[Drawing.Text.TextRenderingHint]::AntiAliasGridFit
  $labelFont=[Drawing.Font]::new('Segoe UI',8,[Drawing.FontStyle]::Regular)
  $titleFont=[Drawing.Font]::new('Segoe UI Semibold',8,[Drawing.FontStyle]::Regular)
- $valueFont=[Drawing.Font]::new('Segoe UI',9,[Drawing.FontStyle]::Regular)
+ $valueFont=[Drawing.Font]::new('Segoe UI',10,[Drawing.FontStyle]::Regular)
  try {
   $g.Clear([Drawing.Color]::Transparent)
   $radius=if ($style -in 'capsule','soft') {13} elseif ($style -eq 'grid') {4} else {7}
@@ -108,7 +111,9 @@ function Render($layout, $palette, $style, $title, $file, $samplesOn) {
   } else {
    FillRound $g $accent 9 10 10 7 3
   }
-  DrawText $g $title $fg $titleFont 37 4 ($layout.w-50) 23 Near
+  # Header decoration contains no rasterized text.
+  FillRound $g $border 37 14 ($layout.w-54) 2 1
+  FillRound $g $accent 37 13 ([Math]::Min(44,$layout.w-54)) 3 1
   foreach ($cell in $layout.cells) {
    $r=if ($style -eq 'capsule') {14} elseif ($style -eq 'soft') {8} elseif ($style -eq 'grid') {1} else {4}
    FillRound $g $panel $cell.x $cell.y $cell.w $cell.h $r
@@ -118,11 +123,13 @@ function Render($layout, $palette, $style, $title, $file, $samplesOn) {
    if ($style -eq 'soft') { FillRound $g $border ($cell.x+5) ($cell.y+23) 64 1 0 }
    $label=if ($labels.ContainsKey($cell.key)) {$labels[$cell.key]} else {'Plugin'}
    $isPlugin=$cell.key -in 'time','weather','cosutom_item'
-   if (-not $isPlugin) { DrawText $g $label $muted $labelFont ($cell.x+8) $cell.y 72 $cell.h Near }
    if ($samplesOn) {
     $value=if ($samples.ContainsKey($cell.key)) {$samples[$cell.key]} else {'Active'}
     if ($isPlugin) { DrawText $g ($label+': '+$value) $fg $valueFont ($cell.x+8) $cell.y 158 $cell.h Far }
-    else { DrawText $g $value $fg $valueFont ($cell.x+80) $cell.y 86 $cell.h Far }
+    else {
+     DrawText $g ($label+': ') $fg $valueFont ($cell.x+8) $cell.y 158 $cell.h Near
+     DrawText $g $value $fg $valueFont ($cell.x+8) $cell.y 158 $cell.h Far
+    }
    }
   }
   $bmp.Save($file,[Drawing.Imaging.ImageFormat]::Png)
@@ -137,7 +144,7 @@ function WriteXml($path, $large, $small, $palette, $author, $pluginMap, $pw, $ph
  [void]$builder.AppendLine("<text_color>$fg,$fg,$fg,$fg,$fg,$fg,$fg,$fg,$fg</text_color>")
  [void]$builder.AppendLine('<specify_each_item_color>0</specify_each_item_color>')
  [void]$builder.AppendLine("<skin_author>$(EscapeXml $author)</skin_author>")
- [void]$builder.AppendLine('<font name="Segoe UI" size="9" style="0"/><display_text>')
+ [void]$builder.AppendLine('<font name="Segoe UI" size="10" style="0"/><display_text>')
  foreach ($key in $order) { [void]$builder.AppendLine("<$key>$(EscapeXml $labels[$key]): </$key>") }
  [void]$builder.AppendLine('</display_text></skin>')
  if ($pluginMap.Count) {
@@ -145,15 +152,15 @@ function WriteXml($path, $large, $small, $palette, $author, $pluginMap, $pw, $ph
   foreach ($key in $pluginMap.Keys) { [void]$builder.AppendLine("<$key>$(EscapeXml $pluginMap[$key])</$key>") }
   [void]$builder.AppendLine('</plugin_map>')
  }
- [void]$builder.AppendLine('<layout text_height="30" no_label="1">')
+ [void]$builder.AppendLine('<layout text_height="30" no_label="0">')
  foreach ($pair in @(@('layout_l',$large),@('layout_s',$small))) {
   $tag=$pair[0]; $layout=$pair[1]
   [void]$builder.AppendLine("<$tag width=`"$($layout.w)`" height=`"$($layout.h)`">")
   foreach ($cell in $layout.cells) {
    $plugin=$cell.key -in 'time','weather','cosutom_item'
-   $x=$cell.x+$(if ($plugin) {8} else {80})
-   $width=if ($plugin) {158} else {86}
-   [void]$builder.AppendLine("<$($cell.key) x=`"$x`" y=`"$($cell.y)`" width=`"$width`" align=`"1`" show=`"1`"/>")
+   $x=$cell.x+8
+   $width=158
+   [void]$builder.AppendLine("<$($cell.key) x=`"$x`" y=`"$($cell.y)`" width=`"$width`" align=`"3`" show=`"1`"/>")
   }
   [void]$builder.AppendLine("</$tag>")
  }
@@ -180,12 +187,12 @@ foreach ($group in $designs | Group-Object package) {
   $sp=Join-Path $previews ($design.variant+'-small.png')
   Render $large $design.colors $design.style $design.title $lp $true
   Render $small $design.colors $design.style $design.title $sp $true
-  $preview=[Drawing.Bitmap]::new($pw,$ph,[Drawing.Imaging.PixelFormat]::Format32bppArgb)
+  $preview=[Drawing.Bitmap]::new(($pw*3),($ph*3),[Drawing.Imaging.PixelFormat]::Format32bppArgb)
   $g=[Drawing.Graphics]::FromImage($preview)
   try {
    $g.Clear([Drawing.Color]::Transparent)
    $a=[Drawing.Image]::FromFile($lp); $b=[Drawing.Image]::FromFile($sp)
-   try { $g.DrawImageUnscaled($a,0,0); $g.DrawImageUnscaled($b,0,$sy) } finally { $a.Dispose(); $b.Dispose() }
+   try { $g.DrawImageUnscaled($a,0,0); $g.DrawImageUnscaled($b,0,($sy*3)) } finally { $a.Dispose(); $b.Dispose() }
    $preview.Save((Join-Path $previews ($design.variant+'.png')),[Drawing.Imaging.ImageFormat]::Png)
   } finally { $g.Dispose(); $preview.Dispose() }
   [IO.Compression.ZipFile]::CreateFromDirectory($dir,(Join-Path $packages ($design.variant+'.zip')),[IO.Compression.CompressionLevel]::Optimal,$true,[Text.UTF8Encoding]::new($false))
